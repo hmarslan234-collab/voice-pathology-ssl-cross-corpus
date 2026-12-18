@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "sample_rate": 16000,
+  "vowel": "a",
+  "ssl_models": [
+    "facebook/wav2vec2-base",
+    "facebook/hubert-base-ls960",
+    "microsoft/wavlm-base"
+  ],
+  "corpora": [
+    "SVD",
+    "VOICED",
+    "PVQD"
+  ]
+}
